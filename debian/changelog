@@ -1,3 +1,9 @@
+ddm-mx (26.11.1) mx; urgency=medium
+
+  * fix issue with nvidia-470 detection in nvidia-detect-mx
+
+ -- Dolphin Oracle <dolphinoracle@gmail.com>  Fri, 13 Nov 2026 20:56:16 -0500
+
 ddm-mx (26.08.01) mx; urgency=medium
 
   * add bash-completion function

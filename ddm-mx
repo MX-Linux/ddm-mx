@@ -501,6 +501,7 @@ fi
   
   #we are going to install this package 
   echo $(eval_gettext "NVIDIA packages to install are ") $DRIVER | tee -a $LOG
+  secureboot_key_hint before
 
 #keep going
   YES_no $(eval_gettext "Continue?")
@@ -626,6 +627,7 @@ fi
   [ "$POSTINSTALL" ] && echo $(eval_gettext "Finished") | tee -a $LOG
   echo ""
   finish_purge_message
+  [ "$POSTINSTALL" ] && secureboot_key_hint after
   [ "$INSTALL_FAILED" ] && install_failed_hint "$logstart"
   
 }
@@ -1497,6 +1499,78 @@ echo $(eval_gettext "Ok")...| tee -a $LOG
            apt purge -y cuda-keyring
            apt-get update
            install_nvidia
+}
+
+# Secure Boot on? mokutil if it gives an answer, else the firmware variable
+# (4 attribute bytes, then 1 = enabled) - works without mokutil and systemd
+secureboot_enabled()
+{
+local out
+if command -v mokutil >/dev/null; then
+	out=$(LANG=C mokutil --sb-state 2>/dev/null)
+	case $out in
+		*"SecureBoot enabled"*) return 0 ;;
+		*"SecureBoot disabled"*) return 1 ;;
+	esac
+fi
+[ "$(od -An -t u1 -j4 -N1 /sys/firmware/efi/efivars/SecureBoot-8be4df61-93ca-11d2-aa0d-00e098032b8c 2>/dev/null | tr -d ' ')" = 1 ]
+}
+
+# Secure Boot: the NVIDIA kernel modules are built by dkms and signed with this
+# system's dkms key (/var/lib/dkms/mok.pub). With Secure Boot on they load only
+# after that key is enrolled once (MOK). Hint only, nothing is changed here.
+secureboot_key_hint()
+{
+local when=$1 pub=/var/lib/dkms/mok.pub serial note have_mok=true
+local YELLOW="\033[1;33m" NC="\033[0m"
+secureboot_enabled || return 0
+command -v mokutil >/dev/null || have_mok=false
+if [ ! -f "$pub" ]; then
+	[ "$when" = after ] && return 0
+elif $have_mok; then
+	LANG=C mokutil --test-key "$pub" 2>/dev/null | grep -q 'already enrolled' && return 0
+	serial=$(openssl x509 -inform DER -in "$pub" -noout -serial 2>/dev/null | cut -d= -f2)
+	if [ -n "$serial" ] && LANG=C mokutil --list-new 2>/dev/null | tr -d ' :\n' | tr 'a-f' 'A-F' | grep -q "$serial"; then
+		echo $(eval_gettext "Secure Boot: enrolling the driver signing key is already prepared - complete it in the blue MOK management screen at the next reboot.") | tee -a $LOG
+		return 0
+	fi
+fi
+echo ""
+if [ "$when" = before ]; then
+	note=$(eval_gettext "Secure Boot is enabled on this system.")
+	echo -e "${YELLOW}${note}${NC}"; echo "$note" >> $LOG
+	echo $(eval_gettext "The NVIDIA driver is signed with the driver signing key of this system. It loads only after this key is enrolled once - the steps are shown at the end.") | tee -a $LOG
+	echo ""
+	return 0
+fi
+local user head
+user=$(logname 2>/dev/null); user=${user:-$SUDO_USER}
+note="/home/$user/ddm-mx-nvidia_removal_command.txt"
+if $have_mok; then
+	head=$(eval_gettext "Secure Boot is enabled and the driver signing key of this system is not enrolled yet.")
+else
+	head=$(eval_gettext "Secure Boot is enabled. mokutil is not installed, so it is not known whether the driver signing key of this system is enrolled. If it is not:")
+fi
+echo "========================================"
+echo -e "${YELLOW}${head}${NC}"
+echo "$head" >> $LOG
+{
+echo $(eval_gettext "Until it is enrolled the NVIDIA driver does not load, and the graphical desktop may not start.")
+echo $(eval_gettext "Enroll the key once:")
+$have_mok || echo "    sudo apt install mokutil"
+echo "    sudo mokutil --import /var/lib/dkms/mok.pub"
+echo "    $(eval_gettext "(choose a one-time password)")"
+echo $(eval_gettext "Then reboot. In the blue MOK management screen press a key within 10 seconds, then:")
+echo "    Enroll MOK -> Continue -> Yes -> $(eval_gettext "one-time password") -> Reboot"
+echo "========================================"
+} | tee -a $LOG
+[ -n "$user" ] && [ -f "$note" ] && {
+echo ""
+echo "$head"
+$have_mok || echo "    sudo apt install mokutil"
+echo "    sudo mokutil --import /var/lib/dkms/mok.pub"
+echo "    Enroll MOK -> Continue -> Yes -> $(eval_gettext "one-time password") -> Reboot"
+} >> "$note"
 }
 
 # Kernels dkms builds the driver for: the running kernel. In a chroot (e.g.

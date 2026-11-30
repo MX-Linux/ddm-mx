@@ -28,7 +28,8 @@ source gettext.sh
 DEBIAN_VERSION_CODENAME=$(grep VERSION_CODENAME /etc/os-release|cut -d"=" -f2)
 DEBIAN_VERSION_NUMBER=$(cat /etc/debian_version  |cut -d"." -f1)
 
-VERSION="26.07.02"
+VERSION=$(dpkg-query -W -f='${Version}' ddm-mx 2>/dev/null)
+VERSION=${VERSION:-unknown}
 ME=${0##*/}
 CLI_PROG="ddm-mx"
 LOCK_FILE="/run/lock/$CLI_PROG"
@@ -463,7 +464,7 @@ function install_nvidia {
   
 if [ "$BUMBLEBEE_NVIDIA_VERSION" = "nvidia-legacy-340xx-driver" ] ; then   
 #error message about when bumblebee drivers can be used
-		echo $(eval_gettext "Unsupported configuration.  bumblebee only works with 390xx drivers and up.") |tee $LOG
+		echo $(eval_gettext "Unsupported configuration.  bumblebee only works with 390xx drivers and up.") |tee -a $LOG
 		my_exit
 fi
 
@@ -525,7 +526,18 @@ fi
 
   #the nvidia install command will be presented here for the log
   echo $(eval_gettext "Nvidia command ") "= apt-get install --install-recommends --reinstall -y $FORCE $SWITCH $BP $DRIVER" | tee -a $LOG
-  apt-get install --reinstall -y linux-headers-$(uname -r) build-essential $TESTSWITCH 2>&1 | tee -a $LOG
+  local logstart=$(cat $LOG 2>/dev/null | wc -l)
+  # the kernel the driver is built for: the running one, in a chroot the newest installed
+  local kernel=$(target_kernels | tail -n 1)
+  kernel=${kernel:-$(uname -r)}
+  [ "$kernel" != "$(uname -r)" ] && echo "chroot: running kernel $(uname -r) not installed here, target kernel(s): $(target_kernels | tr '\n' ' ')" | tee -a $LOG
+  apt-get install --reinstall -y linux-headers-$kernel build-essential $TESTSWITCH 2>&1 | tee -a $LOG
+  # dkms builds the driver for these kernels: without headers stop here
+  if ! $TEST && ! kernel_headers_present; then
+  	echo $(eval_gettext "ERROR: no kernel headers for kernel") $kernel | tee -a $LOG
+  	install_failed_hint "$logstart" headers "$kernel"
+  	return 1
+  fi
   
   #install matching libxnvctrl0 for developer repo drivers
   if [ "$NVIDIA_OVERRIDE" = "true" ]; then
@@ -533,8 +545,17 @@ fi
   fi
   
   apt-get install --reinstall $INSTALL_RECOMMENDS -y $SWITCH $BP $DRIVER $TESTSWITCH 2>&1 | tee -a $LOG
-  if [ "$?" = "0" ]; then
-  	POSTINSTALL=true;
+  if [ "${PIPESTATUS[0]}" = "0" ]; then
+  	if ! $TEST && ! nvidia_module_built; then
+  		# e.g. no kernel headers: dkms skips the build, but apt still succeeds
+  		INSTALL_FAILED=true
+  		echo $(eval_gettext "ERROR: the NVIDIA kernel module was not built for kernel") $kernel | tee -a $LOG
+  	else
+  		POSTINSTALL=true;
+  	fi
+  else
+  	INSTALL_FAILED=true
+  	echo $(eval_gettext "ERROR: the driver installation failed - see") $LOG | tee -a $LOG
   fi
   
   #install certain 32 bit libs that don't like --install-recommends
@@ -602,9 +623,10 @@ fi
   	#update initramfs one more time
   	  	update_initramfs
   fi
-  echo $(eval_gettext "Finished") | tee -a $LOG
+  [ "$POSTINSTALL" ] && echo $(eval_gettext "Finished") | tee -a $LOG
   echo ""
   finish_purge_message
+  [ "$INSTALL_FAILED" ] && install_failed_hint "$logstart"
   
 }
 
@@ -652,7 +674,7 @@ function install_open {
   echo $(eval_gettext "Open command ") "= apt-get install --reinstall -y $FORCE $DRIVER" | tee -a $LOG
   apt-get install --reinstall $FORCE $DRIVER $TESTSWITCH 2>&1 | tee -a $LOG
   
-  if [ "$?" = "0" ]; then 
+  if [ "${PIPESTATUS[0]}" = "0" ]; then 
       #success at installing open source drivers
       echo $(eval_gettext "Open drivers installed") | tee -a $LOG
   fi
@@ -1477,6 +1499,107 @@ echo $(eval_gettext "Ok")...| tee -a $LOG
            install_nvidia
 }
 
+# Kernels dkms builds the driver for: the running kernel. In a chroot (e.g.
+# chroot-rescue-scan) the running kernel is the host's and not installed here,
+# then dkms builds for the installed kernels - same rule here.
+target_kernels()
+{
+local k
+if [ -d "/lib/modules/$(uname -r)/kernel" ]; then
+	uname -r
+	return
+fi
+for k in $(ls -1v /lib/modules 2>/dev/null); do
+	[ -d "/lib/modules/$k/kernel" ] && echo "$k"
+done
+}
+
+kernel_headers_present()
+{
+local k
+for k in $(target_kernels); do
+	[ -e "/lib/modules/$k/build" ] && return 0
+done
+return 1
+}
+
+# dkms installs the NVIDIA kernel modules to updates/dkms of the kernel
+nvidia_module_built()
+{
+local k
+for k in $(target_kernels); do
+	find "/lib/modules/$k/updates/dkms" -name 'nvidia*.ko*' 2>/dev/null | grep -q . && return 0
+done
+return 1
+}
+
+# The driver install failed: show the reason (apt/dpkg/dkms error lines of this
+# run), whether a reboot is safe, and the next steps. Nothing is changed here.
+install_failed_hint()
+{
+local start=${1:-0} mode=$2 kernel=${3:-$(uname -r)} reason state head user note restore
+local RED="\033[1;31m" YELLOW="\033[1;33m" NC="\033[0m"
+reason=$(tail -n +$((start + 1)) "$LOG" 2>/dev/null | grep -E '^E: |^dpkg: error|^Error!|Bad return status|make\.log|^Errors were encountered|^ [a-z0-9][a-z0-9.+-]+$|No kernel headers|install the linux-headers|not built for kernel|no kernel headers for kernel|headers for this kernel do not seem' | tail -n 10)
+echo ""
+echo "========================================"
+head=$(eval_gettext "ERROR: the NVIDIA driver installation failed.")
+echo -e "${RED}${head}${NC}"; echo "$head" >> $LOG
+if [ -n "$reason" ]; then
+	echo $(eval_gettext "Reason (messages of the package manager):") | tee -a $LOG
+	echo "$reason" | sed 's/^/    /' | tee -a $LOG
+fi
+echo "" | tee -a $LOG
+if [ -f /etc/modprobe.d/nvidia-blacklists-nouveau.conf ] && ! nvidia_module_built; then
+	state=$(eval_gettext "WARNING: the open source driver (nouveau) is already disabled, but no NVIDIA driver was built. Do not reboot before one of the steps below is done - otherwise the screen may stay black.")
+	echo -e "${RED}${state}${NC}"; echo "$state" >> $LOG
+	restore=true
+elif [ -n "$(dpkg --audit 2>/dev/null)" ]; then
+	state=$(eval_gettext "The installation stopped halfway. Do one of the steps below before the next reboot.")
+	echo -e "${YELLOW}${state}${NC}"; echo "$state" >> $LOG
+else
+	state=$(eval_gettext "No driver package was left half installed. The system starts as before with the current graphics driver.")
+	echo "$state" | tee -a $LOG
+fi
+if [ "$mode" = headers ]; then
+	echo "" | tee -a $LOG
+	echo $(eval_gettext "The NVIDIA driver is built for this kernel and needs its kernel headers:") linux-headers-$kernel | tee -a $LOG
+	echo $(eval_gettext "If they cannot be installed, start a kernel that has them (boot menu: Advanced options) and run ddm-mx again.") | tee -a $LOG
+fi
+{
+echo ""
+echo $(eval_gettext "What to do now:")
+echo "  1. $(eval_gettext "Fix the cause shown above (for example: no network connection, another package manager is running) and run ddm-mx again.")"
+echo "  2. $(eval_gettext "Or restore the open source driver (nouveau):") sudo ddm-mx --purge nvidia"
+echo $(eval_gettext "When asking for help in the MX forum, post the lines above and attach the file") $LOG
+echo "========================================"
+} | tee -a $LOG
+user=$(logname 2>/dev/null); user=${user:-$SUDO_USER}
+note="/home/$user/ddm-mx-nvidia_removal_command.txt"
+[ -n "$user" ] && [ -f "$note" ] && {
+echo ""
+echo "$head"
+[ -n "$reason" ] && echo "$reason" | sed 's/^/    /'
+echo "$state"
+echo "sudo ddm-mx --purge nvidia"
+} >> "$note"
+[ "$restore" ] || return 0
+# nouveau is blacklisted and no nvidia module exists: offer the way back
+# (the removal part of --purge nvidia, works without network)
+echo ""
+YES_no "$(eval_gettext "Restore the open source driver (nouveau) now (same as: sudo ddm-mx --purge nvidia)?")"
+if [ "$?" = "0" ]; then
+	local FORCE="-y"
+	purge_proprietary_drivers
+	if [ ! -f /etc/modprobe.d/nvidia-blacklists-nouveau.conf ]; then
+		echo $(eval_gettext "Open source driver (nouveau) restored - the system starts as before.") | tee -a $LOG
+	else
+		echo $(eval_gettext "ERROR: restoring the open source driver (nouveau) failed. Before the next reboot run:") "sudo ddm-mx --purge nvidia" | tee -a $LOG
+	fi
+else
+	echo $(eval_gettext "Not changed. Before the next reboot run:") "sudo ddm-mx --purge nvidia" | tee -a $LOG
+fi
+}
+
 update_initramfs()
 {
 if $TEST ; then
@@ -1608,6 +1731,7 @@ check_open_kernel_modules(){
 
 rotate_log(){
 
+[ -f "$LOG" ] || return 0
 local test=$(stat -c%s $LOG)
 
 if (( $test > 200000 )); then

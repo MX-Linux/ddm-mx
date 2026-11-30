@@ -1563,7 +1563,7 @@ fi
 if [ "$mode" = headers ]; then
 	echo "" | tee -a $LOG
 	echo $(eval_gettext "The NVIDIA driver is built for this kernel and needs its kernel headers:") linux-headers-$kernel | tee -a $LOG
-	echo $(eval_gettext "If they cannot be installed, start a kernel that has them (boot menu: Advanced options) and run ddm-mx again.") | tee -a $LOG
+	echo $(eval_gettext "If they cannot be installed, the NVIDIA driver cannot work with this kernel. Either keep the open source driver (nouveau), or start a kernel that has its headers (boot menu: Advanced options), remove this kernel, and run ddm-mx again.") | tee -a $LOG
 fi
 {
 echo ""

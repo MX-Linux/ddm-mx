@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-26 07:03-0400\n"
+"POT-Creation-Date: 2026-11-29 20:47-0500\n"
 "PO-Revision-Date: 2016-11-29 14:08+0000\n"
 "Last-Translator: Brian Masinick, 2026\n"
 "Language-Team: English (United States) (https://app.transifex.com/anticapitalista/teams/10162/en_US/)\n"
@@ -22,45 +22,45 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. blanket error message
-#: ../ddm-mx:54
+#: ../ddm-mx:55
 #, sh-format
 msgid "Unknown error"
 msgstr "Unknown error"
 
 #. error for options
-#: ../ddm-mx:56
+#: ../ddm-mx:57
 #, sh-format
 msgid "Option-"
 msgstr "Option-"
 
 #. tell that option needs an arguement
-#: ../ddm-mx:58
+#: ../ddm-mx:59
 #, sh-format
 msgid "requires an argument."
 msgstr "requires an argument."
 
 #. must run as root or elevated
-#: ../ddm-mx:60
+#: ../ddm-mx:61
 #, sh-format
 msgid "Run as root"
 msgstr "Run as root"
 
 #. say what we are installing drivers for
-#: ../ddm-mx:62
+#: ../ddm-mx:63
 #, sh-format
 msgid "Install drivers for: "
 msgstr "Install drivers for: "
 
 #. desktop name
 #. The desktop entry name will be displayed within the menu.
-#: ../ddm-mx:69 ../xdg/ddm-nvidia.desktop.in:3
+#: ../ddm-mx:70 ../xdg/ddm-nvidia.desktop.in:3
 msgid "Nvidia driver installer"
 msgstr "Nvidia driver installer"
 
 #. desktop comment
 #. TRANSLATORS:
 #. The desktop entry comment will be shown within the menu.
-#: ../ddm-mx:71 ../xdg/ddm-nvidia.desktop.in:6
+#: ../ddm-mx:72 ../xdg/ddm-nvidia.desktop.in:6
 msgid "Install proprietary nvidia driver from repo"
 msgstr "Install proprietary nvidia driver from repo"
 
@@ -71,107 +71,115 @@ msgstr "Install proprietary nvidia driver from repo"
 #. not a legal option
 #. check for not a number, or a null
 #. Option chosen is invalid
-#: ../ddm-mx:152 ../ddm-mx:163 ../ddm-mx:1355 ../ddm-mx:1364
+#: ../ddm-mx:227 ../ddm-mx:238 ../ddm-mx:1457 ../ddm-mx:1466
 #, sh-format
 msgid "Invalid option"
 msgstr "Invalid option"
 
 #. ##file locking
-#: ../ddm-mx:181
+#: ../ddm-mx:256
 #, sh-format
 msgid "creating lock ..."
 msgstr "creating lock ..."
 
 #. apt purge of drivers specified
-#: ../ddm-mx:222
+#: ../ddm-mx:297
 #, sh-format
 msgid "Purge drivers for: "
 msgstr "Purge drivers for: "
 
 #. times stamp.  starting at this day and time
-#: ../ddm-mx:224 ../ddm-mx:246
+#: ../ddm-mx:299 ../ddm-mx:321
 #, sh-format
 msgid "Start at (m/d/y):"
 msgstr "Start at (m/d/y):"
 
 #. unknown option
-#: ../ddm-mx:232
+#: ../ddm-mx:307
 #, sh-format
 msgid "ERROR: Unknown argument: $DRV"
 msgstr "ERROR: Unknown argument: $DRV"
 
-#: ../ddm-mx:265 ../ddm-mx:1151
+#: ../ddm-mx:340 ../ddm-mx:1253
 #, sh-format
 msgid "ERROR: Unknown argument: "
 msgstr "ERROR: Unknown argument: "
 
-#: ../ddm-mx:281
+#: ../ddm-mx:356
 #, sh-format
 msgid "Device Driver Manager Help:"
 msgstr "Device Driver Manager Help:"
 
-#: ../ddm-mx:283
+#: ../ddm-mx:358
 msgid "The following options are allowed:"
 msgstr "The following options are allowed:"
 
-#: ../ddm-mx:285
+#: ../ddm-mx:360
 msgid "Offer debian-backports alternative"
 msgstr "Offer debian-backports alternative"
 
-#: ../ddm-mx:287
+#: ../ddm-mx:362
 msgid "Offer Nvidia developer repo alternative"
 msgstr "Offer Nvidia developer repo alternative"
 
-#: ../ddm-mx:288
+#: ../ddm-mx:363
 msgid "Implies -f nvidia-driver"
 msgstr "Implies -f nvidia-driver"
 
-#: ../ddm-mx:290
+#: ../ddm-mx:365
 msgid "Create 20-nvidia.conf"
 msgstr "Create 20-nvidia.conf"
 
-#: ../ddm-mx:292
+#: ../ddm-mx:367
 msgid "Add grub commandline and modules options to help with wayland"
 msgstr "Add grub commandline and modules options to help with wayland"
 
-#: ../ddm-mx:294
+#: ../ddm-mx:369
 msgid "Remove grub commandline and modules options related to wayland"
 msgstr "Remove grub commandline and modules options related to wayland"
 
-#: ../ddm-mx:296
+#: ../ddm-mx:371
 msgid "Install given driver."
 msgstr "Install given driver."
 
-#: ../ddm-mx:297
+#: ../ddm-mx:372
 msgid "drivers: nvidia, open, fixbumblebee"
 msgstr "drivers: nvidia, open, fixbumblebee"
 
-#: ../ddm-mx:299
+#: ../ddm-mx:374
 msgid "Purge given driver."
 msgstr "Purge given driver."
 
-#: ../ddm-mx:300
+#: ../ddm-mx:375
 msgid "driver: nvidia"
 msgstr "driver: nvidia"
 
-#: ../ddm-mx:302
+#: ../ddm-mx:377
 msgid "force specific nvidia driver package."
 msgstr "force specific nvidia driver package."
 
-#: ../ddm-mx:307
+#: ../ddm-mx:382
 msgid "For development testing only!  simulate installs"
 msgstr "For development testing only!  simulate installs"
 
-#: ../ddm-mx:308
+#: ../ddm-mx:383
 msgid "This will install drivers for pre-defined hardware."
 msgstr "This will install drivers for pre-defined hardware."
 
-#: ../ddm-mx:309
+#: ../ddm-mx:384
 msgid "Use with -i."
 msgstr "Use with -i."
 
-#. error message about when bumblebee drivers can be used
+#: ../ddm-mx:386
+msgid "Specify a PCI device ID to check instead of autodetecting."
+msgstr ""
+
 #: ../ddm-mx:388
+msgid "Show this help message"
+msgstr ""
+
+#. error message about when bumblebee drivers can be used
+#: ../ddm-mx:467
 #, sh-format
 msgid ""
 "Unsupported configuration.  bumblebee only works with 390xx drivers and up."
@@ -179,272 +187,287 @@ msgstr ""
 "Unsupported configuration.  bumblebee only works with 390xx drivers and up."
 
 #. installed hardware requires this driver
-#: ../ddm-mx:419
+#: ../ddm-mx:498
 #, sh-format
 msgid "Need driver: "
 msgstr "Need driver: "
 
 #. we are going to install this package
-#: ../ddm-mx:424
+#: ../ddm-mx:503
 #, sh-format
 msgid "NVIDIA packages to install are "
 msgstr "NVIDIA packages to install are "
 
 #. keep going
-#: ../ddm-mx:427 ../ddm-mx:856
+#: ../ddm-mx:507 ../ddm-mx:958
 #, sh-format
 msgid "Continue?"
 msgstr "Continue?"
 
 #. the nvidia install command will be presented here for the log
-#: ../ddm-mx:449
+#: ../ddm-mx:529
 #, sh-format
 msgid "Nvidia command "
 msgstr "Nvidia command "
 
-#: ../ddm-mx:482
+#: ../ddm-mx:538
+#, sh-format
+msgid "ERROR: no kernel headers for kernel"
+msgstr ""
+
+#: ../ddm-mx:553
+#, sh-format
+msgid "ERROR: the NVIDIA kernel module was not built for kernel"
+msgstr ""
+
+#: ../ddm-mx:559
+#, sh-format
+msgid "ERROR: the driver installation failed - see"
+msgstr ""
+
+#: ../ddm-mx:582
 #, sh-format
 msgid "ERROR: Could not configure Bumblebee for user: "
 msgstr "ERROR: Could not configure Bumblebee for user: "
 
-#: ../ddm-mx:486
+#: ../ddm-mx:586
 #, sh-format
 msgid "test enabled, not creating xorg.conf file"
 msgstr "test enabled, not creating xorg.conf file"
 
-#: ../ddm-mx:490
+#: ../ddm-mx:590
 #, sh-format
 msgid "creating /etc/X11/xorg.conf file"
 msgstr "creating /etc/X11/xorg.conf file"
 
-#: ../ddm-mx:527
+#: ../ddm-mx:627
 #, sh-format
 msgid "Finished"
 msgstr "Finished"
 
 #. success in removing proprietary drivers and returning to open source
 #. drivers
-#: ../ddm-mx:560
+#: ../ddm-mx:662
 #, sh-format
 msgid "Proprietary drivers removed"
 msgstr "Proprietary drivers removed"
 
 #. the command to restore open source drivers presented for the log
-#: ../ddm-mx:574
+#: ../ddm-mx:676
 #, sh-format
 msgid "Open command "
 msgstr "Open command "
 
 #. success at installing open source drivers
-#: ../ddm-mx:579
+#: ../ddm-mx:681
 #, sh-format
 msgid "Open drivers installed"
 msgstr "Open drivers installed"
 
 #. return sources to a state before this application made any changes
-#: ../ddm-mx:598 ../ddm-mx:604 ../ddm-mx:610 ../ddm-mx:617 ../ddm-mx:625
+#: ../ddm-mx:700 ../ddm-mx:706 ../ddm-mx:712 ../ddm-mx:719 ../ddm-mx:727
 #, sh-format
 msgid "Resetting sources"
 msgstr "Resetting sources"
 
-#: ../ddm-mx:640
+#: ../ddm-mx:742
 #, sh-format
 msgid "Press <Enter> to exit"
 msgstr "Press <Enter> to exit"
 
 #. enabling debian-backports
-#: ../ddm-mx:654
+#: ../ddm-mx:756
 #, sh-format
 msgid "Enabling backports repo"
 msgstr "Enabling backports repo"
 
-#: ../ddm-mx:655 ../ddm-mx:665
+#: ../ddm-mx:757 ../ddm-mx:767
 #, sh-format
 msgid "Running apt-get update..."
 msgstr "Running apt-get update..."
 
 #. enabling mx_test_repo
-#: ../ddm-mx:664
+#: ../ddm-mx:766
 #, sh-format
 msgid "Enabling MX Test repo"
 msgstr "Enabling MX Test repo"
 
 #. enabling nvidia-direct repo
-#: ../ddm-mx:675
+#: ../ddm-mx:777
 #, sh-format
 msgid "Enabling Nvidia developer repo"
 msgstr "Enabling Nvidia developer repo"
 
 #. getting the nvidia gpg archive key
-#: ../ddm-mx:677 ../ddm-mx:685
+#: ../ddm-mx:779 ../ddm-mx:787
 #, sh-format
 msgid "Getting Nvidia repo signing key"
 msgstr "Getting Nvidia repo signing key"
 
 #. try debian 12 version as a fallback
-#: ../ddm-mx:683
+#: ../ddm-mx:785
 #, sh-format
 msgid "Debian 13 repo not found, falling back to Debian 12 repository"
 msgstr "Debian 13 repo not found, falling back to Debian 12 repository"
 
 #. problem downloading and installing the nvidia gpg key package
-#: ../ddm-mx:696
+#: ../ddm-mx:798
 #, sh-format
 msgid "Error downloading nvidia direct repo key"
 msgstr "Error downloading nvidia direct repo key"
 
-#: ../ddm-mx:708
+#: ../ddm-mx:810
 #, sh-format
 msgid "Would you like to check debian-backports for a later version?"
 msgstr "Would you like to check debian-backports for a later version?"
 
-#: ../ddm-mx:710
+#: ../ddm-mx:812
 #, sh-format
 msgid "Yes or No?"
 msgstr "Yes or No?"
 
-#: ../ddm-mx:712 ../ddm-mx:1308 ../ddm-mx:1480 ../ddm-mx:1487
+#: ../ddm-mx:814 ../ddm-mx:1410 ../ddm-mx:1767 ../ddm-mx:1774
 #, sh-format
 msgid "Yes"
 msgstr "Yes"
 
-#: ../ddm-mx:713 ../ddm-mx:1309 ../ddm-mx:1481 ../ddm-mx:1488
+#: ../ddm-mx:815 ../ddm-mx:1411 ../ddm-mx:1768 ../ddm-mx:1775
 #, sh-format
 msgid "No"
 msgstr "No"
 
 #. user enters a number corresponding to the the driver version they want
-#: ../ddm-mx:715 ../ddm-mx:778 ../ddm-mx:812 ../ddm-mx:1205 ../ddm-mx:1311
-#: ../ddm-mx:1346 ../ddm-mx:1483 ../ddm-mx:1490
+#: ../ddm-mx:817 ../ddm-mx:880 ../ddm-mx:914 ../ddm-mx:1307 ../ddm-mx:1413
+#: ../ddm-mx:1448 ../ddm-mx:1770 ../ddm-mx:1777
 #, sh-format
 msgid "Enter Number of selection"
 msgstr "Enter Number of selection"
 
-#: ../ddm-mx:719 ../ddm-mx:723 ../ddm-mx:736 ../ddm-mx:740 ../ddm-mx:753
-#: ../ddm-mx:757 ../ddm-mx:782 ../ddm-mx:789 ../ddm-mx:816 ../ddm-mx:823
-#: ../ddm-mx:1392
+#: ../ddm-mx:821 ../ddm-mx:825 ../ddm-mx:838 ../ddm-mx:842 ../ddm-mx:855
+#: ../ddm-mx:859 ../ddm-mx:884 ../ddm-mx:891 ../ddm-mx:918 ../ddm-mx:925
+#: ../ddm-mx:1494
 #, sh-format
 msgid "Ok"
 msgstr "Ok"
 
-#: ../ddm-mx:726 ../ddm-mx:743 ../ddm-mx:760 ../ddm-mx:794 ../ddm-mx:830
-#: ../ddm-mx:1211 ../ddm-mx:1318
+#: ../ddm-mx:828 ../ddm-mx:845 ../ddm-mx:862 ../ddm-mx:896 ../ddm-mx:932
+#: ../ddm-mx:1313 ../ddm-mx:1420
 #, sh-format
 msgid "invalid option."
 msgstr "invalid option."
 
 #. NVIDIA_XCONFIG=""
-#: ../ddm-mx:726 ../ddm-mx:743 ../ddm-mx:760 ../ddm-mx:792 ../ddm-mx:794
-#: ../ddm-mx:828 ../ddm-mx:830 ../ddm-mx:1210 ../ddm-mx:1211 ../ddm-mx:1317
-#: ../ddm-mx:1318
+#: ../ddm-mx:828 ../ddm-mx:845 ../ddm-mx:862 ../ddm-mx:894 ../ddm-mx:896
+#: ../ddm-mx:930 ../ddm-mx:932 ../ddm-mx:1312 ../ddm-mx:1313 ../ddm-mx:1419
+#: ../ddm-mx:1420
 #, sh-format
 msgid "exiting"
 msgstr "exiting"
 
-#: ../ddm-mx:732 ../ddm-mx:733
+#: ../ddm-mx:834 ../ddm-mx:835
 #, sh-format
 msgid "Would you like to check MX Test Repo for a later version?"
 msgstr "Would you like to check MX Test Repo for a later version?"
 
-#: ../ddm-mx:749 ../ddm-mx:750
+#: ../ddm-mx:851 ../ddm-mx:852
 #, sh-format
 msgid "Would you like to check the Nvidia developer repo for a later version?"
 msgstr ""
 "Would you like to check the Nvidia developer repo for a later version?"
 
 #. a choice of driver versions is being offerred
-#: ../ddm-mx:768 ../ddm-mx:802
+#: ../ddm-mx:870 ../ddm-mx:904
 #, sh-format
 msgid "Which driver do you wish to install"
 msgstr "Which driver do you wish to install"
 
-#: ../ddm-mx:770
+#: ../ddm-mx:872
 #, sh-format
 msgid "Main repos or debian-backports?"
 msgstr "Main repos or debian-backports?"
 
-#: ../ddm-mx:772 ../ddm-mx:806
+#: ../ddm-mx:874 ../ddm-mx:908
 #, sh-format
 msgid "Main"
 msgstr "Main"
 
-#: ../ddm-mx:776 ../ddm-mx:810
+#: ../ddm-mx:878 ../ddm-mx:912
 #, sh-format
 msgid "Exit"
 msgstr "Exit"
 
-#: ../ddm-mx:804
+#: ../ddm-mx:906
 #, sh-format
 msgid "Main repos or MX Test"
 msgstr "Main repos or MX Test"
 
-#: ../ddm-mx:808
+#: ../ddm-mx:910
 #, sh-format
 msgid "MX Test"
 msgstr "MX Test"
 
-#: ../ddm-mx:846 ../ddm-mx:1368
+#: ../ddm-mx:948 ../ddm-mx:1470
 #, sh-format
 msgid "Candidate is: "
 msgstr "Candidate is: "
 
 #. installed version, if any
-#: ../ddm-mx:847 ../ddm-mx:1166 ../ddm-mx:1176 ../ddm-mx:1185
+#: ../ddm-mx:949 ../ddm-mx:1268 ../ddm-mx:1278 ../ddm-mx:1287
 #, sh-format
 msgid "Installed is: "
 msgstr "Installed is: "
 
-#: ../ddm-mx:855
+#: ../ddm-mx:957
 #, sh-format
 msgid "Refreshing Sources with apt-get update"
 msgstr "Refreshing Sources with apt-get update"
 
-#: ../ddm-mx:862
+#: ../ddm-mx:964
 #, sh-format
 msgid "There was a problem with the apt-get update.  See $LOG for details"
 msgstr "There was a problem with the apt-get update.  See $LOG for details"
 
 #. provide user with information on going back to open source drivers
-#: ../ddm-mx:873
+#: ../ddm-mx:975
 #, sh-format
 msgid "To restore open source drivers use:  "
 msgstr "To restore open source drivers use:  "
 
-#: ../ddm-mx:890
+#: ../ddm-mx:992
 #, sh-format
 msgid "To restore open source drivers later use:  "
 msgstr "To restore open source drivers later use:  "
 
 #. provide user with information on where file with recovery command is stored
-#: ../ddm-mx:903
+#: ../ddm-mx:1005
 #, sh-format
 msgid "For recovery help see "
 msgstr "For recovery help see "
 
 #. provide user with information on where file with recovery command is stored
-#: ../ddm-mx:907
+#: ../ddm-mx:1009
 #, sh-format
 msgid "Information written to "
 msgstr "Information written to "
 
 #. found an installation from source
-#: ../ddm-mx:950
+#: ../ddm-mx:1052
 #, sh-format
 msgid "Possible previous install from source or smxi/sgfxi detected."
 msgstr "Possible previous install from source or smxi/sgfxi detected."
 
-#: ../ddm-mx:951
+#: ../ddm-mx:1053
 #, sh-format
 msgid "Version detected: "
 msgstr "Version detected: "
 
-#: ../ddm-mx:952
+#: ../ddm-mx:1054
 #, sh-format
 msgid "Latest possible with this script : "
 msgstr "Latest possible with this script : "
 
 #. please remove the source installation if you wish to use ddm-mx
-#: ../ddm-mx:954
+#: ../ddm-mx:1056
 #, sh-format
 msgid ""
 "Please remove with  <sudo nvidia-install --uninstall> and reboot if you wish"
@@ -453,19 +476,19 @@ msgstr ""
 "Please remove with  <sudo nvidia-install --uninstall> and reboot if you wish"
 " to proceed"
 
-#: ../ddm-mx:961
+#: ../ddm-mx:1063
 #, sh-format
 msgid "Possible previous install detected."
 msgstr "Possible previous install detected."
 
 #. possible hybrid graphics detected
-#: ../ddm-mx:977
+#: ../ddm-mx:1079
 #, sh-format
 msgid "nvidia-optimus detected"
 msgstr "nvidia-optimus detected"
 
 #. ask if this system has hybrid graphics
-#: ../ddm-mx:981
+#: ../ddm-mx:1083
 #, sh-format
 msgid ""
 "Answer the next question NO if you are using your Optimus Nvidia card in "
@@ -474,17 +497,17 @@ msgstr ""
 "Answer the next question NO if you are using your Optimus Nvidia card in "
 "discrete mode"
 
-#: ../ddm-mx:982
+#: ../ddm-mx:1084
 #, sh-format
 msgid "Is this a NVIDIA/INTEL Optimus system?"
 msgstr "Is this a NVIDIA/INTEL Optimus system?"
 
-#: ../ddm-mx:1022
+#: ../ddm-mx:1124
 #, sh-format
 msgid "You can use the new PRIMUS driver built in to the nvidia drivers."
 msgstr "You can use the new PRIMUS driver built in to the nvidia drivers."
 
-#: ../ddm-mx:1023
+#: ../ddm-mx:1125
 #, sh-format
 msgid ""
 "Use \"nvidia-run-mx\" followed by your application command to use the nvidia"
@@ -493,7 +516,7 @@ msgstr ""
 "Use \"nvidia-run-mx\" followed by your application command to use the nvidia"
 " graphics"
 
-#: ../ddm-mx:1025
+#: ../ddm-mx:1127
 #, sh-format
 msgid ""
 "If you want to force the older bumblebee optimus drivers,\\n quit and "
@@ -502,17 +525,17 @@ msgstr ""
 "If you want to force the older bumblebee optimus drivers,\\n quit and "
 "restart with sudo ddm-mx -i nvidia -f bumblebee-nvidia"
 
-#: ../ddm-mx:1028 ../ddm-mx:1034
+#: ../ddm-mx:1130 ../ddm-mx:1136
 #, sh-format
 msgid "You need to use the bumblebee-nvidia driver."
 msgstr "You need to use the bumblebee-nvidia driver."
 
-#: ../ddm-mx:1047
+#: ../ddm-mx:1149
 #, sh-format
 msgid "nvidia driver not available, check your repo sources"
 msgstr "nvidia driver not available, check your repo sources"
 
-#: ../ddm-mx:1052
+#: ../ddm-mx:1154
 #, sh-format
 msgid ""
 "Uh oh. Your card is only supported by older legacy drivers which are not in "
@@ -522,130 +545,287 @@ msgstr ""
 "any current Debian suite."
 
 #. candidate from enabled repos
-#: ../ddm-mx:1162 ../ddm-mx:1173 ../ddm-mx:1182
+#: ../ddm-mx:1264 ../ddm-mx:1275 ../ddm-mx:1284
 #, sh-format
 msgid "Main repo candidate is:  "
 msgstr "Main repo candidate is:  "
 
 #. candidate from debian backports repo
-#: ../ddm-mx:1164
+#: ../ddm-mx:1266
 #, sh-format
 msgid "Debian backports candidate is:  "
 msgstr "Debian backports candidate is:  "
 
 #. test repo candidate
-#: ../ddm-mx:1175
+#: ../ddm-mx:1277
 #, sh-format
 msgid "MX Test repo candidate is:  "
 msgstr "MX Test repo candidate is:  "
 
 #. Nvidia developer repo candidate here
-#: ../ddm-mx:1184
+#: ../ddm-mx:1286
 #, sh-format
 msgid "Nvidia developer repo candidate is:  "
 msgstr "Nvidia developer repo candidate is:  "
 
-#: ../ddm-mx:1197
+#: ../ddm-mx:1299
 #, sh-format
 msgid "nvidia driver already installed"
 msgstr "nvidia driver already installed"
 
-#: ../ddm-mx:1199
+#: ../ddm-mx:1301
 #, sh-format
 msgid "Reinstall or quit?"
 msgstr "Reinstall or quit?"
 
-#: ../ddm-mx:1202
+#: ../ddm-mx:1304
 #, sh-format
 msgid "Reinstall"
 msgstr "Reinstall"
 
-#: ../ddm-mx:1203 ../ddm-mx:1336
+#: ../ddm-mx:1305 ../ddm-mx:1438
 #, sh-format
 msgid "quit"
 msgstr "quit"
 
-#: ../ddm-mx:1209
+#: ../ddm-mx:1311
 #, sh-format
 msgid "reinstalling"
 msgstr "reinstalling"
 
-#: ../ddm-mx:1232
+#: ../ddm-mx:1334
 #, sh-format
 msgid "No nvidia card found - exiting"
 msgstr "No nvidia card found - exiting"
 
-#: ../ddm-mx:1241
+#: ../ddm-mx:1343
 #, sh-format
 msgid "Installing latest nvidia-detect package"
 msgstr "Installing latest nvidia-detect package"
 
 #. # Ask to try installing the latest nvidia driver if graphics card is
 #. unknown
-#: ../ddm-mx:1306
+#: ../ddm-mx:1408
 #, sh-format
 msgid "Try latest nvidia-driver?"
 msgstr "Try latest nvidia-driver?"
 
 #. Offer all versions of nvidia-driver available in repository
-#: ../ddm-mx:1332
+#: ../ddm-mx:1434
 #, sh-format
 msgid "Available Nvidia Developer Repo Versions"
 msgstr "Available Nvidia Developer Repo Versions"
 
 #. Disable the Nvidia repo, menu options
-#: ../ddm-mx:1335
+#: ../ddm-mx:1437
 #, sh-format
 msgid "Disable Nvidia Developer Repo (default)"
 msgstr "Disable Nvidia Developer Repo (default)"
 
+#: ../ddm-mx:1534
+#, sh-format
+msgid ""
+"Secure Boot: enrolling the driver signing key is already prepared - complete"
+" it in the blue MOK management screen at the next reboot."
+msgstr ""
+
+#: ../ddm-mx:1540
+#, sh-format
+msgid "Secure Boot is enabled on this system."
+msgstr ""
+
+#: ../ddm-mx:1542
+#, sh-format
+msgid ""
+"The NVIDIA driver is signed with the driver signing key of this system. It "
+"loads only after this key is enrolled once - the steps are shown at the end."
+msgstr ""
+
+#: ../ddm-mx:1550
+#, sh-format
+msgid ""
+"Secure Boot is enabled and the driver signing key of this system is not "
+"enrolled yet."
+msgstr ""
+
+#: ../ddm-mx:1552
+#, sh-format
+msgid ""
+"Secure Boot is enabled. mokutil is not installed, so it is not known whether"
+" the driver signing key of this system is enrolled. If it is not:"
+msgstr ""
+
+#: ../ddm-mx:1558
+#, sh-format
+msgid ""
+"Until it is enrolled the NVIDIA driver does not load, and the graphical "
+"desktop may not start."
+msgstr ""
+
+#: ../ddm-mx:1559
+#, sh-format
+msgid "Enroll the key once:"
+msgstr ""
+
+#: ../ddm-mx:1562
+#, sh-format
+msgid "(choose a one-time password)"
+msgstr ""
+
+#: ../ddm-mx:1563
+#, sh-format
+msgid ""
+"Then reboot. In the blue MOK management screen press a key within 10 "
+"seconds, then:"
+msgstr ""
+
+#: ../ddm-mx:1564 ../ddm-mx:1572
+#, sh-format
+msgid "one-time password"
+msgstr ""
+
+#: ../ddm-mx:1619
+#, sh-format
+msgid "ERROR: the NVIDIA driver installation failed."
+msgstr ""
+
+#: ../ddm-mx:1622
+#, sh-format
+msgid "Reason (messages of the package manager):"
+msgstr ""
+
+#: ../ddm-mx:1627
+#, sh-format
+msgid ""
+"WARNING: the open source driver (nouveau) is already disabled, but no NVIDIA"
+" driver was built. Do not reboot before one of the steps below is done - "
+"otherwise the screen may stay black."
+msgstr ""
+
+#: ../ddm-mx:1631
+#, sh-format
+msgid ""
+"The installation stopped halfway. Do one of the steps below before the next "
+"reboot."
+msgstr ""
+
+#: ../ddm-mx:1634
+#, sh-format
+msgid ""
+"No driver package was left half installed. The system starts as before with "
+"the current graphics driver."
+msgstr ""
+
+#: ../ddm-mx:1639
+#, sh-format
+msgid ""
+"The NVIDIA driver is built for this kernel and needs its kernel headers:"
+msgstr ""
+
+#: ../ddm-mx:1640
+#, sh-format
+msgid ""
+"If they cannot be installed, the NVIDIA driver cannot work with this kernel."
+" Either keep the open source driver (nouveau), or start a kernel that has "
+"its headers (boot menu: Advanced options), remove this kernel, and run ddm-"
+"mx again."
+msgstr ""
+
+#: ../ddm-mx:1644
+#, sh-format
+msgid "What to do now:"
+msgstr ""
+
+#: ../ddm-mx:1645
+#, sh-format
+msgid ""
+"Fix the cause shown above (for example: no network connection, another "
+"package manager is running) and run ddm-mx again."
+msgstr ""
+
+#: ../ddm-mx:1646
+#, sh-format
+msgid "Or restore the open source driver (nouveau):"
+msgstr ""
+
+#: ../ddm-mx:1647
+#, sh-format
+msgid ""
+"When asking for help in the MX forum, post the lines above and attach the "
+"file"
+msgstr ""
+
+#: ../ddm-mx:1663
+#, sh-format
+msgid ""
+"Restore the open source driver (nouveau) now (same as: sudo ddm-mx --purge "
+"nvidia)?"
+msgstr ""
+
+#: ../ddm-mx:1668
+#, sh-format
+msgid "Open source driver (nouveau) restored - the system starts as before."
+msgstr ""
+
+#: ../ddm-mx:1670
+#, sh-format
+msgid ""
+"ERROR: restoring the open source driver (nouveau) failed. Before the next "
+"reboot run:"
+msgstr ""
+
+#: ../ddm-mx:1673
+#, sh-format
+msgid "Not changed. Before the next reboot run:"
+msgstr ""
+
 #. set up nvidia kernel modules options and grub boot loader options
-#: ../ddm-mx:1416
+#: ../ddm-mx:1691
 #, sh-format
 msgid "adding module options and grub config"
 msgstr "adding module options and grub config"
 
 #. #remove nvidia kernel modules options and grub boot loader options
-#: ../ddm-mx:1432
+#: ../ddm-mx:1707
 #, sh-format
 msgid "removing module options and grub config"
 msgstr "removing module options and grub config"
 
 #. Kernel modules debian packages found
-#: ../ddm-mx:1471
+#: ../ddm-mx:1758
 #, sh-format
 msgid "Open Source Kernel Modules Found"
 msgstr ""
 
 #. # Ask to try installing the latest open nvidia kernel modules if present
-#: ../ddm-mx:1474
+#: ../ddm-mx:1761
 #, sh-format
 msgid "Try Open Source Kernel Modules?"
 msgstr ""
 
-#: ../ddm-mx:1475
+#: ../ddm-mx:1762
 #, sh-format
 msgid "These replace the proprietary Nvidia kernel modules"
 msgstr ""
 
-#: ../ddm-mx:1476
+#: ../ddm-mx:1763
 #, sh-format
 msgid "These Open Source Kernel Modules are developed and supplied by Nvidia."
 msgstr ""
 
-#: ../ddm-mx:1480 ../ddm-mx:1488
+#: ../ddm-mx:1767 ../ddm-mx:1775
 #, sh-format
 msgid "(default)"
 msgstr ""
 
 #. message confirming choice of using open kernel modules
-#: ../ddm-mx:1500
+#: ../ddm-mx:1789
 #, sh-format
 msgid "Trying open kernel modules"
 msgstr ""
 
 #. message confirming choice of using nvidia's proprietary kernel modules
-#: ../ddm-mx:1505
+#: ../ddm-mx:1794
 #, sh-format
 msgid "Using proprietary kernel modules"
 msgstr ""

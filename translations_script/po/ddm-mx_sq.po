@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-26 07:03-0400\n"
+"POT-Creation-Date: 2026-11-29 20:47-0500\n"
 "PO-Revision-Date: 2016-11-29 14:08+0000\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>, 2026\n"
 "Language-Team: Albanian (https://app.transifex.com/anticapitalista/teams/10162/sq/)\n"
@@ -23,45 +23,45 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. blanket error message
-#: ../ddm-mx:54
+#: ../ddm-mx:55
 #, sh-format
 msgid "Unknown error"
 msgstr "Gabim i panjohur"
 
 #. error for options
-#: ../ddm-mx:56
+#: ../ddm-mx:57
 #, sh-format
 msgid "Option-"
 msgstr "Mundësia-"
 
 #. tell that option needs an arguement
-#: ../ddm-mx:58
+#: ../ddm-mx:59
 #, sh-format
 msgid "requires an argument."
 msgstr "lyp një argument."
 
 #. must run as root or elevated
-#: ../ddm-mx:60
+#: ../ddm-mx:61
 #, sh-format
 msgid "Run as root"
 msgstr "Xhirojeni si rrënjë"
 
 #. say what we are installing drivers for
-#: ../ddm-mx:62
+#: ../ddm-mx:63
 #, sh-format
 msgid "Install drivers for: "
 msgstr "Instalo përudhës për: "
 
 #. desktop name
 #. The desktop entry name will be displayed within the menu.
-#: ../ddm-mx:69 ../xdg/ddm-nvidia.desktop.in:3
+#: ../ddm-mx:70 ../xdg/ddm-nvidia.desktop.in:3
 msgid "Nvidia driver installer"
 msgstr "Instalues përudhësish Nvidia"
 
 #. desktop comment
 #. TRANSLATORS:
 #. The desktop entry comment will be shown within the menu.
-#: ../ddm-mx:71 ../xdg/ddm-nvidia.desktop.in:6
+#: ../ddm-mx:72 ../xdg/ddm-nvidia.desktop.in:6
 msgid "Install proprietary nvidia driver from repo"
 msgstr "Instalo përudhës pronësor nvidia që nga depoja"
 
@@ -72,111 +72,121 @@ msgstr "Instalo përudhës pronësor nvidia që nga depoja"
 #. not a legal option
 #. check for not a number, or a null
 #. Option chosen is invalid
-#: ../ddm-mx:152 ../ddm-mx:163 ../ddm-mx:1355 ../ddm-mx:1364
+#: ../ddm-mx:227 ../ddm-mx:238 ../ddm-mx:1457 ../ddm-mx:1466
 #, sh-format
 msgid "Invalid option"
 msgstr "Mundësi e pavlefshme"
 
 #. ##file locking
-#: ../ddm-mx:181
+#: ../ddm-mx:256
 #, sh-format
 msgid "creating lock ..."
 msgstr "po krijohet kyçje …"
 
 #. apt purge of drivers specified
-#: ../ddm-mx:222
+#: ../ddm-mx:297
 #, sh-format
 msgid "Purge drivers for: "
 msgstr "Spastroji përudhësat për: "
 
 #. times stamp.  starting at this day and time
-#: ../ddm-mx:224 ../ddm-mx:246
+#: ../ddm-mx:299 ../ddm-mx:321
 #, sh-format
 msgid "Start at (m/d/y):"
 msgstr "Fillo më d(/m/y):"
 
 #. unknown option
-#: ../ddm-mx:232
+#: ../ddm-mx:307
 #, sh-format
 msgid "ERROR: Unknown argument: $DRV"
 msgstr "GABIM: Argument i panjohur: $DRV"
 
-#: ../ddm-mx:265 ../ddm-mx:1151
+#: ../ddm-mx:340 ../ddm-mx:1253
 #, sh-format
 msgid "ERROR: Unknown argument: "
 msgstr "GABIM: Argument i panjohur: "
 
-#: ../ddm-mx:281
+#: ../ddm-mx:356
 #, sh-format
 msgid "Device Driver Manager Help:"
 msgstr "Ndihmë për Përgjegjës Përudhësish Pajisjesh:"
 
-#: ../ddm-mx:283
+#: ../ddm-mx:358
 msgid "The following options are allowed:"
 msgstr "Lejohen mundësitë vijuese:"
 
-#: ../ddm-mx:285
+#: ../ddm-mx:360
 msgid "Offer debian-backports alternative"
 msgstr "Ofro alternativë debian-backports"
 
-#: ../ddm-mx:287
+#: ../ddm-mx:362
 msgid "Offer Nvidia developer repo alternative"
 msgstr "Ofro alternativë depoje zhvilluesish Nvidia"
 
-#: ../ddm-mx:288
+#: ../ddm-mx:363
 msgid "Implies -f nvidia-driver"
 msgstr "Nënkupton -f nvidia-driver"
 
-#: ../ddm-mx:290
+#: ../ddm-mx:365
 msgid "Create 20-nvidia.conf"
 msgstr "Krijo 20-nvidia.conf"
 
-#: ../ddm-mx:292
+#: ../ddm-mx:367
 msgid "Add grub commandline and modules options to help with wayland"
 msgstr ""
 "Shtoni mundësitë grub për rresht urdhrash dhe module, për të ndihmuar me "
 "Wayland-in"
 
-#: ../ddm-mx:294
+#: ../ddm-mx:369
 msgid "Remove grub commandline and modules options related to wayland"
 msgstr ""
 "Hiqini mundësitë grub për rresht urdhrash dhe module të lidhura me Wayland-"
 "in"
 
-#: ../ddm-mx:296
+#: ../ddm-mx:371
 msgid "Install given driver."
 msgstr "Instalo përudhësin e dhënë."
 
-#: ../ddm-mx:297
+#: ../ddm-mx:372
 msgid "drivers: nvidia, open, fixbumblebee"
 msgstr "përudhësa: nvidia, open, fixbumblebee"
 
-#: ../ddm-mx:299
+#: ../ddm-mx:374
 msgid "Purge given driver."
 msgstr "Spastroje përudhësin e dhënë."
 
-#: ../ddm-mx:300
+#: ../ddm-mx:375
 msgid "driver: nvidia"
 msgstr "përudhës: nvidia"
 
-#: ../ddm-mx:302
+#: ../ddm-mx:377
 msgid "force specific nvidia driver package."
 msgstr "apliko me detyrim paketë specifike përudhësi nvidia."
 
-#: ../ddm-mx:307
+#: ../ddm-mx:382
 msgid "For development testing only!  simulate installs"
 msgstr "Vetëm për testim zhvillimi!  simulo instalime"
 
-#: ../ddm-mx:308
+#: ../ddm-mx:383
 msgid "This will install drivers for pre-defined hardware."
 msgstr "Kjo do të instalojë përudhësa për hardware të paracaktuar."
 
-#: ../ddm-mx:309
+#: ../ddm-mx:384
 msgid "Use with -i."
 msgstr "Përdoreni me -i."
 
-#. error message about when bumblebee drivers can be used
+#: ../ddm-mx:386
+msgid "Specify a PCI device ID to check instead of autodetecting."
+msgstr ""
+"Jepni një ID pajisjeje PCI që të kontrollohet, në vend se pikasje të "
+"automatizuar."
+
 #: ../ddm-mx:388
+msgid "Show this help message"
+msgstr "Shfaq këtë mesazh ndihme"
+
+#. error message about when bumblebee drivers can be used
+#: ../ddm-mx:467
 #, sh-format
 msgid ""
 "Unsupported configuration.  bumblebee only works with 390xx drivers and up."
@@ -185,177 +195,192 @@ msgstr ""
 "sipër."
 
 #. installed hardware requires this driver
-#: ../ddm-mx:419
+#: ../ddm-mx:498
 #, sh-format
 msgid "Need driver: "
 msgstr "Lyp përudhës: "
 
 #. we are going to install this package
-#: ../ddm-mx:424
+#: ../ddm-mx:503
 #, sh-format
 msgid "NVIDIA packages to install are "
 msgstr "Paketat NVIDIA për instalim janë "
 
 #. keep going
-#: ../ddm-mx:427 ../ddm-mx:856
+#: ../ddm-mx:507 ../ddm-mx:958
 #, sh-format
 msgid "Continue?"
 msgstr "Të vazhdohet?"
 
 #. the nvidia install command will be presented here for the log
-#: ../ddm-mx:449
+#: ../ddm-mx:529
 #, sh-format
 msgid "Nvidia command "
 msgstr "Urdhër Nvidia "
 
-#: ../ddm-mx:482
+#: ../ddm-mx:538
+#, sh-format
+msgid "ERROR: no kernel headers for kernel"
+msgstr "GABIM: s’ka krye kerneli për kernelin"
+
+#: ../ddm-mx:553
+#, sh-format
+msgid "ERROR: the NVIDIA kernel module was not built for kernel"
+msgstr "GABIM: moduli NVIDIA i kernelit s’qe montuar për kernelin"
+
+#: ../ddm-mx:559
+#, sh-format
+msgid "ERROR: the driver installation failed - see"
+msgstr "GABIM: instalimi i përudhësit dështoi - shihni"
+
+#: ../ddm-mx:582
 #, sh-format
 msgid "ERROR: Could not configure Bumblebee for user: "
 msgstr "GABIM: S’u formësua dot Bumblebee për përdorim: "
 
-#: ../ddm-mx:486
+#: ../ddm-mx:586
 #, sh-format
 msgid "test enabled, not creating xorg.conf file"
 msgstr "testim i aktivizuar, s’po krijohet kartelë xorg.conf"
 
-#: ../ddm-mx:490
+#: ../ddm-mx:590
 #, sh-format
 msgid "creating /etc/X11/xorg.conf file"
 msgstr "po krijohet kartelë /etc/X11/xorg.conf"
 
-#: ../ddm-mx:527
+#: ../ddm-mx:627
 #, sh-format
 msgid "Finished"
 msgstr "Përfundoi"
 
 #. success in removing proprietary drivers and returning to open source
 #. drivers
-#: ../ddm-mx:560
+#: ../ddm-mx:662
 #, sh-format
 msgid "Proprietary drivers removed"
 msgstr "Përudhësit pronësorë u hoqën"
 
 #. the command to restore open source drivers presented for the log
-#: ../ddm-mx:574
+#: ../ddm-mx:676
 #, sh-format
 msgid "Open command "
 msgstr "Urdhër për të hapur "
 
 #. success at installing open source drivers
-#: ../ddm-mx:579
+#: ../ddm-mx:681
 #, sh-format
 msgid "Open drivers installed"
 msgstr "Përudhësit e hapur u instaluan"
 
 #. return sources to a state before this application made any changes
-#: ../ddm-mx:598 ../ddm-mx:604 ../ddm-mx:610 ../ddm-mx:617 ../ddm-mx:625
+#: ../ddm-mx:700 ../ddm-mx:706 ../ddm-mx:712 ../ddm-mx:719 ../ddm-mx:727
 #, sh-format
 msgid "Resetting sources"
 msgstr "Po rikthen burimet te parazgjedhjet"
 
-#: ../ddm-mx:640
+#: ../ddm-mx:742
 #, sh-format
 msgid "Press <Enter> to exit"
 msgstr "Shtypni tastin <Enter> që të dilet"
 
 #. enabling debian-backports
-#: ../ddm-mx:654
+#: ../ddm-mx:756
 #, sh-format
 msgid "Enabling backports repo"
 msgstr "Po aktivizohet depo “backports”"
 
-#: ../ddm-mx:655 ../ddm-mx:665
+#: ../ddm-mx:757 ../ddm-mx:767
 #, sh-format
 msgid "Running apt-get update..."
 msgstr "Po xhirohet “apt-get update”…"
 
 #. enabling mx_test_repo
-#: ../ddm-mx:664
+#: ../ddm-mx:766
 #, sh-format
 msgid "Enabling MX Test repo"
 msgstr "Po aktivizohet depo MX Test"
 
 #. enabling nvidia-direct repo
-#: ../ddm-mx:675
+#: ../ddm-mx:777
 #, sh-format
 msgid "Enabling Nvidia developer repo"
 msgstr "Po aktivizohet depo zhvilluesish Nvidia"
 
 #. getting the nvidia gpg archive key
-#: ../ddm-mx:677 ../ddm-mx:685
+#: ../ddm-mx:779 ../ddm-mx:787
 #, sh-format
 msgid "Getting Nvidia repo signing key"
 msgstr "Po merret kyç nënshkrimi depoje Nvidia"
 
 #. try debian 12 version as a fallback
-#: ../ddm-mx:683
+#: ../ddm-mx:785
 #, sh-format
 msgid "Debian 13 repo not found, falling back to Debian 12 repository"
 msgstr "S’u gjet depo Debian 13, po përdoret, nga halli, depoja Debian 12"
 
 #. problem downloading and installing the nvidia gpg key package
-#: ../ddm-mx:696
+#: ../ddm-mx:798
 #, sh-format
 msgid "Error downloading nvidia direct repo key"
 msgstr "Gabim në shkarkim kyçi depoje të drejtpërdrejtë nvidia"
 
-#: ../ddm-mx:708
+#: ../ddm-mx:810
 #, sh-format
 msgid "Would you like to check debian-backports for a later version?"
 msgstr ""
 "Do të donit të kontrollohen te debian-backports për një version të "
 "mëvonshëm?"
 
-#: ../ddm-mx:710
+#: ../ddm-mx:812
 #, sh-format
 msgid "Yes or No?"
 msgstr "Po apo Jo?"
 
-#: ../ddm-mx:712 ../ddm-mx:1308 ../ddm-mx:1480 ../ddm-mx:1487
+#: ../ddm-mx:814 ../ddm-mx:1410 ../ddm-mx:1767 ../ddm-mx:1774
 #, sh-format
 msgid "Yes"
 msgstr "Po"
 
-#: ../ddm-mx:713 ../ddm-mx:1309 ../ddm-mx:1481 ../ddm-mx:1488
+#: ../ddm-mx:815 ../ddm-mx:1411 ../ddm-mx:1768 ../ddm-mx:1775
 #, sh-format
 msgid "No"
 msgstr "Jo"
 
 #. user enters a number corresponding to the the driver version they want
-#: ../ddm-mx:715 ../ddm-mx:778 ../ddm-mx:812 ../ddm-mx:1205 ../ddm-mx:1311
-#: ../ddm-mx:1346 ../ddm-mx:1483 ../ddm-mx:1490
+#: ../ddm-mx:817 ../ddm-mx:880 ../ddm-mx:914 ../ddm-mx:1307 ../ddm-mx:1413
+#: ../ddm-mx:1448 ../ddm-mx:1770 ../ddm-mx:1777
 #, sh-format
 msgid "Enter Number of selection"
 msgstr "Jepni Numër përzgjedhjeje"
 
-#: ../ddm-mx:719 ../ddm-mx:723 ../ddm-mx:736 ../ddm-mx:740 ../ddm-mx:753
-#: ../ddm-mx:757 ../ddm-mx:782 ../ddm-mx:789 ../ddm-mx:816 ../ddm-mx:823
-#: ../ddm-mx:1392
+#: ../ddm-mx:821 ../ddm-mx:825 ../ddm-mx:838 ../ddm-mx:842 ../ddm-mx:855
+#: ../ddm-mx:859 ../ddm-mx:884 ../ddm-mx:891 ../ddm-mx:918 ../ddm-mx:925
+#: ../ddm-mx:1494
 #, sh-format
 msgid "Ok"
 msgstr "Ok"
 
-#: ../ddm-mx:726 ../ddm-mx:743 ../ddm-mx:760 ../ddm-mx:794 ../ddm-mx:830
-#: ../ddm-mx:1211 ../ddm-mx:1318
+#: ../ddm-mx:828 ../ddm-mx:845 ../ddm-mx:862 ../ddm-mx:896 ../ddm-mx:932
+#: ../ddm-mx:1313 ../ddm-mx:1420
 #, sh-format
 msgid "invalid option."
 msgstr "mundësi e pavlefshme."
 
 #. NVIDIA_XCONFIG=""
-#: ../ddm-mx:726 ../ddm-mx:743 ../ddm-mx:760 ../ddm-mx:792 ../ddm-mx:794
-#: ../ddm-mx:828 ../ddm-mx:830 ../ddm-mx:1210 ../ddm-mx:1211 ../ddm-mx:1317
-#: ../ddm-mx:1318
+#: ../ddm-mx:828 ../ddm-mx:845 ../ddm-mx:862 ../ddm-mx:894 ../ddm-mx:896
+#: ../ddm-mx:930 ../ddm-mx:932 ../ddm-mx:1312 ../ddm-mx:1313 ../ddm-mx:1419
+#: ../ddm-mx:1420
 #, sh-format
 msgid "exiting"
 msgstr "po dilet"
 
-#: ../ddm-mx:732 ../ddm-mx:733
+#: ../ddm-mx:834 ../ddm-mx:835
 #, sh-format
 msgid "Would you like to check MX Test Repo for a later version?"
 msgstr ""
 "Do të donit të kontrollohet MX Test Repo për një version të mëvonshëm?"
 
-#: ../ddm-mx:749 ../ddm-mx:750
+#: ../ddm-mx:851 ../ddm-mx:852
 #, sh-format
 msgid "Would you like to check the Nvidia developer repo for a later version?"
 msgstr ""
@@ -363,98 +388,98 @@ msgstr ""
 "të vonshëm?"
 
 #. a choice of driver versions is being offerred
-#: ../ddm-mx:768 ../ddm-mx:802
+#: ../ddm-mx:870 ../ddm-mx:904
 #, sh-format
 msgid "Which driver do you wish to install"
 msgstr "Cilin përudhës do të donit të instalohet"
 
-#: ../ddm-mx:770
+#: ../ddm-mx:872
 #, sh-format
 msgid "Main repos or debian-backports?"
 msgstr "Depot kryesore apo debian-backports?"
 
-#: ../ddm-mx:772 ../ddm-mx:806
+#: ../ddm-mx:874 ../ddm-mx:908
 #, sh-format
 msgid "Main"
 msgstr "Kryesoret"
 
-#: ../ddm-mx:776 ../ddm-mx:810
+#: ../ddm-mx:878 ../ddm-mx:912
 #, sh-format
 msgid "Exit"
 msgstr "Dalje"
 
-#: ../ddm-mx:804
+#: ../ddm-mx:906
 #, sh-format
 msgid "Main repos or MX Test"
 msgstr "Depo kryesore, ose MX Test"
 
-#: ../ddm-mx:808
+#: ../ddm-mx:910
 #, sh-format
 msgid "MX Test"
 msgstr "MX Test"
 
-#: ../ddm-mx:846 ../ddm-mx:1368
+#: ../ddm-mx:948 ../ddm-mx:1470
 #, sh-format
 msgid "Candidate is: "
 msgstr "Kandidati është: "
 
 #. installed version, if any
-#: ../ddm-mx:847 ../ddm-mx:1166 ../ddm-mx:1176 ../ddm-mx:1185
+#: ../ddm-mx:949 ../ddm-mx:1268 ../ddm-mx:1278 ../ddm-mx:1287
 #, sh-format
 msgid "Installed is: "
 msgstr "I instaluari është: "
 
-#: ../ddm-mx:855
+#: ../ddm-mx:957
 #, sh-format
 msgid "Refreshing Sources with apt-get update"
 msgstr "Po rifreskohen Burimet me “apt-get update”"
 
-#: ../ddm-mx:862
+#: ../ddm-mx:964
 #, sh-format
 msgid "There was a problem with the apt-get update.  See $LOG for details"
 msgstr "Pati një problem me “apt-get update”.  Për hollësi, shihni $LOG"
 
 #. provide user with information on going back to open source drivers
-#: ../ddm-mx:873
+#: ../ddm-mx:975
 #, sh-format
 msgid "To restore open source drivers use:  "
 msgstr "Që të riktheni përudhës me burim të hapur, përdorni: "
 
-#: ../ddm-mx:890
+#: ../ddm-mx:992
 #, sh-format
 msgid "To restore open source drivers later use:  "
 msgstr "Që të riktheni përudhës me burim të hapur më vonë, përdorni: "
 
 #. provide user with information on where file with recovery command is stored
-#: ../ddm-mx:903
+#: ../ddm-mx:1005
 #, sh-format
 msgid "For recovery help see "
 msgstr "Për ndihmë mbi rikthim, shihni "
 
 #. provide user with information on where file with recovery command is stored
-#: ../ddm-mx:907
+#: ../ddm-mx:1009
 #, sh-format
 msgid "Information written to "
 msgstr "Hollësitë shkruar te "
 
 #. found an installation from source
-#: ../ddm-mx:950
+#: ../ddm-mx:1052
 #, sh-format
 msgid "Possible previous install from source or smxi/sgfxi detected."
 msgstr "U pikas instalim i mëparshëm i mundshëm prej burimi, ose smxi/sgfxi."
 
-#: ../ddm-mx:951
+#: ../ddm-mx:1053
 #, sh-format
 msgid "Version detected: "
 msgstr "Version i pikasur: "
 
-#: ../ddm-mx:952
+#: ../ddm-mx:1054
 #, sh-format
 msgid "Latest possible with this script : "
 msgstr "Më i riu i mundshëm me këtë programth: "
 
 #. please remove the source installation if you wish to use ddm-mx
-#: ../ddm-mx:954
+#: ../ddm-mx:1056
 #, sh-format
 msgid ""
 "Please remove with  <sudo nvidia-install --uninstall> and reboot if you wish"
@@ -463,19 +488,19 @@ msgstr ""
 "Ju lutemi, hiqeni me  <sudo nvidia-install --uninstall> dhe riniseni, nëse "
 "doni të ecet më tej"
 
-#: ../ddm-mx:961
+#: ../ddm-mx:1063
 #, sh-format
 msgid "Possible previous install detected."
 msgstr "U pikas instalim i mëparshëm i mundshëm prej burimi, ose smxi/sgfxi."
 
 #. possible hybrid graphics detected
-#: ../ddm-mx:977
+#: ../ddm-mx:1079
 #, sh-format
 msgid "nvidia-optimus detected"
 msgstr "U pikas nvidia-optimus"
 
 #. ask if this system has hybrid graphics
-#: ../ddm-mx:981
+#: ../ddm-mx:1083
 #, sh-format
 msgid ""
 "Answer the next question NO if you are using your Optimus Nvidia card in "
@@ -484,18 +509,18 @@ msgstr ""
 "Pyetjes pasuese përgjigjuni me JO, nëse po përdorni kartën tuaj Optimus "
 "Nvidia në mënyrën diskrete"
 
-#: ../ddm-mx:982
+#: ../ddm-mx:1084
 #, sh-format
 msgid "Is this a NVIDIA/INTEL Optimus system?"
 msgstr "A është ky një sistem NVIDIA/INTEL Optimus?"
 
-#: ../ddm-mx:1022
+#: ../ddm-mx:1124
 #, sh-format
 msgid "You can use the new PRIMUS driver built in to the nvidia drivers."
 msgstr ""
 "Mund të përdorni përudhësin e ri PRIMUS që përmbajnë përudhësit Nvidia."
 
-#: ../ddm-mx:1023
+#: ../ddm-mx:1125
 #, sh-format
 msgid ""
 "Use \"nvidia-run-mx\" followed by your application command to use the nvidia"
@@ -504,7 +529,7 @@ msgstr ""
 "Që të përdoren përudhës grafikë nvidia, përdorni “nvidia-run-mx” pasuar nga "
 "urdhri për aplikacionin tuaj"
 
-#: ../ddm-mx:1025
+#: ../ddm-mx:1127
 #, sh-format
 msgid ""
 "If you want to force the older bumblebee optimus drivers,\\n quit and "
@@ -514,17 +539,17 @@ msgstr ""
 "optimus,\\n dilni nga këtu dhe riniseni me: sudo ddm-mx -i nvidia -f "
 "bumblebee-nvidia"
 
-#: ../ddm-mx:1028 ../ddm-mx:1034
+#: ../ddm-mx:1130 ../ddm-mx:1136
 #, sh-format
 msgid "You need to use the bumblebee-nvidia driver."
 msgstr "Lypset të përdorni përudhësin bumblebee-nvidia."
 
-#: ../ddm-mx:1047
+#: ../ddm-mx:1149
 #, sh-format
 msgid "nvidia driver not available, check your repo sources"
 msgstr "s’ka përudhës nvidia, kontrolloni burimet tuaja depo"
 
-#: ../ddm-mx:1052
+#: ../ddm-mx:1154
 #, sh-format
 msgid ""
 "Uh oh. Your card is only supported by older legacy drivers which are not in "
@@ -534,131 +559,319 @@ msgstr ""
 "s’gjenden në ndonjë suitë të tanishme Debian."
 
 #. candidate from enabled repos
-#: ../ddm-mx:1162 ../ddm-mx:1173 ../ddm-mx:1182
+#: ../ddm-mx:1264 ../ddm-mx:1275 ../ddm-mx:1284
 #, sh-format
 msgid "Main repo candidate is:  "
 msgstr "Kandidat për burim kryesor është:"
 
 #. candidate from debian backports repo
-#: ../ddm-mx:1164
+#: ../ddm-mx:1266
 #, sh-format
 msgid "Debian backports candidate is:  "
 msgstr "Kandidat për “Debian backports” është:  "
 
 #. test repo candidate
-#: ../ddm-mx:1175
+#: ../ddm-mx:1277
 #, sh-format
 msgid "MX Test repo candidate is:  "
 msgstr "Kandidat për depo MX Test është:  "
 
 #. Nvidia developer repo candidate here
-#: ../ddm-mx:1184
+#: ../ddm-mx:1286
 #, sh-format
 msgid "Nvidia developer repo candidate is:  "
 msgstr "Depo kandidate zhvilluesish Nvidia është:"
 
-#: ../ddm-mx:1197
+#: ../ddm-mx:1299
 #, sh-format
 msgid "nvidia driver already installed"
 msgstr "përudhës nvidia tashmë i instaluar"
 
-#: ../ddm-mx:1199
+#: ../ddm-mx:1301
 #, sh-format
 msgid "Reinstall or quit?"
 msgstr "Të riinstalohet, apo të dilet?"
 
-#: ../ddm-mx:1202
+#: ../ddm-mx:1304
 #, sh-format
 msgid "Reinstall"
 msgstr "Riinstaloje"
 
-#: ../ddm-mx:1203 ../ddm-mx:1336
+#: ../ddm-mx:1305 ../ddm-mx:1438
 #, sh-format
 msgid "quit"
 msgstr "mbylle"
 
-#: ../ddm-mx:1209
+#: ../ddm-mx:1311
 #, sh-format
 msgid "reinstalling"
 msgstr "riinstalim"
 
-#: ../ddm-mx:1232
+#: ../ddm-mx:1334
 #, sh-format
 msgid "No nvidia card found - exiting"
 msgstr "S’u gjet kartë nvidia - po dilet"
 
-#: ../ddm-mx:1241
+#: ../ddm-mx:1343
 #, sh-format
 msgid "Installing latest nvidia-detect package"
 msgstr "Po instalohet paketa më e re nvidia-detect"
 
 #. # Ask to try installing the latest nvidia driver if graphics card is
 #. unknown
-#: ../ddm-mx:1306
+#: ../ddm-mx:1408
 #, sh-format
 msgid "Try latest nvidia-driver?"
 msgstr "Të provohen përudhësit më të rinj Nvidia?"
 
 #. Offer all versions of nvidia-driver available in repository
-#: ../ddm-mx:1332
+#: ../ddm-mx:1434
 #, sh-format
 msgid "Available Nvidia Developer Repo Versions"
 msgstr "Versione të Gatshëm Depoje Zhvilluesish Nvidia"
 
 #. Disable the Nvidia repo, menu options
-#: ../ddm-mx:1335
+#: ../ddm-mx:1437
 #, sh-format
 msgid "Disable Nvidia Developer Repo (default)"
 msgstr "Çaktivizo Depo Zhvilluesish Nvidia (parazgjedhje)"
 
+#: ../ddm-mx:1534
+#, sh-format
+msgid ""
+"Secure Boot: enrolling the driver signing key is already prepared - complete"
+" it in the blue MOK management screen at the next reboot."
+msgstr ""
+
+#: ../ddm-mx:1540
+#, sh-format
+msgid "Secure Boot is enabled on this system."
+msgstr "Nisje e Siguruar është e aktivizuar në këtë sistem."
+
+#: ../ddm-mx:1542
+#, sh-format
+msgid ""
+"The NVIDIA driver is signed with the driver signing key of this system. It "
+"loads only after this key is enrolled once - the steps are shown at the end."
+msgstr ""
+"Përudhësi NVIDIA është nënshkruar me kyçin e nënshkrimit të përudhësve të "
+"këtij sistemi. Ngarkohet vetëm pasi të jetë përdorur ky kyç një herë - hapat"
+" tregohen në fund."
+
+#: ../ddm-mx:1550
+#, sh-format
+msgid ""
+"Secure Boot is enabled and the driver signing key of this system is not "
+"enrolled yet."
+msgstr ""
+"Nisja e Siguruar është e aktivizuar de kyçi i nënshkrimit të përudhësve të "
+"këtij sistemi s’është përdorur ende."
+
+#: ../ddm-mx:1552
+#, sh-format
+msgid ""
+"Secure Boot is enabled. mokutil is not installed, so it is not known whether"
+" the driver signing key of this system is enrolled. If it is not:"
+msgstr ""
+"Nisja e Siguruar është e aktivizuar. mokutil s’është i instaluar, ndaj "
+"s’dihet nëse kyçi i nënshkrimit të përudhësve të këtij sistemi është "
+"përdorur a jo. Nëse jo:"
+
+#: ../ddm-mx:1558
+#, sh-format
+msgid ""
+"Until it is enrolled the NVIDIA driver does not load, and the graphical "
+"desktop may not start."
+msgstr ""
+
+#: ../ddm-mx:1559
+#, sh-format
+msgid "Enroll the key once:"
+msgstr ""
+
+#: ../ddm-mx:1562
+#, sh-format
+msgid "(choose a one-time password)"
+msgstr "(zgjidhni një fjalëkalim njëpërdorimsh)"
+
+#: ../ddm-mx:1563
+#, sh-format
+msgid ""
+"Then reboot. In the blue MOK management screen press a key within 10 "
+"seconds, then:"
+msgstr ""
+"Mandej bëni rinisje. Te skena blu e administrimit të MOK shtypni një tast "
+"brenda 10 sekondash, mandej:"
+
+#: ../ddm-mx:1564 ../ddm-mx:1572
+#, sh-format
+msgid "one-time password"
+msgstr "fjalëkalim njëpërdorimsh"
+
+#: ../ddm-mx:1619
+#, sh-format
+msgid "ERROR: the NVIDIA driver installation failed."
+msgstr "GABIM: instalimi i përudhësit NVIDIA dështoi."
+
+#: ../ddm-mx:1622
+#, sh-format
+msgid "Reason (messages of the package manager):"
+msgstr "Arsye (mesazhe të përgjegjësit të paketave):"
+
+#: ../ddm-mx:1627
+#, sh-format
+msgid ""
+"WARNING: the open source driver (nouveau) is already disabled, but no NVIDIA"
+" driver was built. Do not reboot before one of the steps below is done - "
+"otherwise the screen may stay black."
+msgstr ""
+"KUJDES: përudhësi me burim të hapët (nouveau) është tashmë i çaktivizuar, "
+"por s’u montua ndonjë përudhës NVIDIA. Mos bëni rinisje, para se të kryhet "
+"njëri nga hapat më poshtë - përndryshe ekrani mund të rrijë i zi."
+
+#: ../ddm-mx:1631
+#, sh-format
+msgid ""
+"The installation stopped halfway. Do one of the steps below before the next "
+"reboot."
+msgstr ""
+"Instalimi u ndal në gjysmë të rrugës. Kryeni një nga hapat më poshtë, para "
+"rinisjes pasuese."
+
+#: ../ddm-mx:1634
+#, sh-format
+msgid ""
+"No driver package was left half installed. The system starts as before with "
+"the current graphics driver."
+msgstr ""
+"S’është lënë gjysmë e instaluar ndonjë paketë përudhësish. Sistemi niset si "
+"më parë, me përudhësin aktual grafik."
+
+#: ../ddm-mx:1639
+#, sh-format
+msgid ""
+"The NVIDIA driver is built for this kernel and needs its kernel headers:"
+msgstr ""
+"Përudhësi NVIDIA është montuar për këtë kernel dhe i duhen krye kerneli:"
+
+#: ../ddm-mx:1640
+#, sh-format
+msgid ""
+"If they cannot be installed, the NVIDIA driver cannot work with this kernel."
+" Either keep the open source driver (nouveau), or start a kernel that has "
+"its headers (boot menu: Advanced options), remove this kernel, and run ddm-"
+"mx again."
+msgstr ""
+"Nëse s’mund të instalohem, përudhësi NVIDIA s’mund të funksionojë me këtë "
+"kernel. Ose mbani përudhësin me burim të hapët (nouveau), ose niseni me "
+"kernelin për të cilin janë kryet (menu nisjesh: Mundësi të thelluara), "
+"hiqeni këtë kernel dhe rixhironi ddm-mx."
+
+#: ../ddm-mx:1644
+#, sh-format
+msgid "What to do now:"
+msgstr "Ç’të bëhet tani:"
+
+#: ../ddm-mx:1645
+#, sh-format
+msgid ""
+"Fix the cause shown above (for example: no network connection, another "
+"package manager is running) and run ddm-mx again."
+msgstr ""
+"Ndreqni shkakun e treguar më sipër (për shembull: s’ka lidhje në internet, "
+"po xhiron një tjetër përgjegjës paketash) dhe rixhironi ddm-mx."
+
+#: ../ddm-mx:1646
+#, sh-format
+msgid "Or restore the open source driver (nouveau):"
+msgstr "Ose riktheni përudhësin me burim të hapët (nouveau):"
+
+#: ../ddm-mx:1647
+#, sh-format
+msgid ""
+"When asking for help in the MX forum, post the lines above and attach the "
+"file"
+msgstr ""
+"Kur të kërkoni ndihmë te forumi MX, postoni rreshtat më sipër dhe "
+"bashkëngjiteni kartelën."
+
+#: ../ddm-mx:1663
+#, sh-format
+msgid ""
+"Restore the open source driver (nouveau) now (same as: sudo ddm-mx --purge "
+"nvidia)?"
+msgstr ""
+"Të rikthehet përudhësi me burim të hapët (nouveau) tani (njësoj me: sudo "
+"ddm-mx --purge nvidia)?"
+
+#: ../ddm-mx:1668
+#, sh-format
+msgid "Open source driver (nouveau) restored - the system starts as before."
+msgstr ""
+"Përudhësi me burim të hapët (nouveau) u rikthye - sistemi niset si më parë."
+
+#: ../ddm-mx:1670
+#, sh-format
+msgid ""
+"ERROR: restoring the open source driver (nouveau) failed. Before the next "
+"reboot run:"
+msgstr ""
+"GABIM: rikthimi i përudhësit me burim të hapët (nouveau) dështoi. Para "
+"rinisjes pasuese xhironi:"
+
+#: ../ddm-mx:1673
+#, sh-format
+msgid "Not changed. Before the next reboot run:"
+msgstr "S’u ndryshua. Pata rinisjes pasuese xhironi:"
+
 #. set up nvidia kernel modules options and grub boot loader options
-#: ../ddm-mx:1416
+#: ../ddm-mx:1691
 #, sh-format
 msgid "adding module options and grub config"
 msgstr "shtim mundësish modulesh dhe formësim grub-i"
 
 #. #remove nvidia kernel modules options and grub boot loader options
-#: ../ddm-mx:1432
+#: ../ddm-mx:1707
 #, sh-format
 msgid "removing module options and grub config"
 msgstr "heqje mundësish modulesh dhe formësimi grub"
 
 #. Kernel modules debian packages found
-#: ../ddm-mx:1471
+#: ../ddm-mx:1758
 #, sh-format
 msgid "Open Source Kernel Modules Found"
 msgstr "U Gjetën Module Kerneli Burimi të Hapët"
 
 #. # Ask to try installing the latest open nvidia kernel modules if present
-#: ../ddm-mx:1474
+#: ../ddm-mx:1761
 #, sh-format
 msgid "Try Open Source Kernel Modules?"
 msgstr "Të Provohen Module Kerneli Me Burim të Hapët?"
 
-#: ../ddm-mx:1475
+#: ../ddm-mx:1762
 #, sh-format
 msgid "These replace the proprietary Nvidia kernel modules"
 msgstr "Këta zëvendësojnë modulet pronësorë Nvidia për kernelin"
 
-#: ../ddm-mx:1476
+#: ../ddm-mx:1763
 #, sh-format
 msgid "These Open Source Kernel Modules are developed and supplied by Nvidia."
 msgstr ""
 "Këta Module Kerneli Me Burim të Hapët zhvillohen dhe jepen nga Nvidia."
 
-#: ../ddm-mx:1480 ../ddm-mx:1488
+#: ../ddm-mx:1767 ../ddm-mx:1775
 #, sh-format
 msgid "(default)"
 msgstr "(parazgjedhje)"
 
 #. message confirming choice of using open kernel modules
-#: ../ddm-mx:1500
+#: ../ddm-mx:1789
 #, sh-format
 msgid "Trying open kernel modules"
 msgstr "Po provohen module kerneli me burim të hapët"
 
 #. message confirming choice of using nvidia's proprietary kernel modules
-#: ../ddm-mx:1505
+#: ../ddm-mx:1794
 #, sh-format
 msgid "Using proprietary kernel modules"
 msgstr "Po përdoren module pronësorë kerneli"
